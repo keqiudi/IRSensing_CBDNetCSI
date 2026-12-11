@@ -1,0 +1,14 @@
+{
+  "note": "请将以下路径修改为您本地存放实测 WiFi CSI 数据集的根目录",
+  "wifi_root": "/path/to/wifi_csi_dataset",
+  "payload_root": "/path/to/wifi_payload_dat_dataset",
+  "sinr_dirs": {
+    "30": "30dB_WiFi/preamble_csi",
+    "25": "25dB_WiFi/preamble_csi",
+    "20": "20dB_WiFi/preamble_csi",
+    "15": "15dB_WiFi/preamble_csi",
+    "10": "10dB_WiFi/preamble_csi",
+    "5": "5dB_WiFi/preamble_csi",
+    "2": "2dB_WiFi/preamble_csi"
+  }
+}

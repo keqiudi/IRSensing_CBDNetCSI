@@ -1,0 +1,23 @@
+{
+  "version": "v2_improved_all7sinr",
+  "seed": 20261205,
+  "sinrs": [25, 20, 15, 10, 5, 2],
+  "include_clean30_identity": true,
+  "base_ch": 48,
+  "est_ch": 32,
+  "epochs": 50,
+  "batch": 32,
+  "lr": 0.001,
+  "min_lr": 0.00001,
+  "weight_decay": 0.0001,
+  "grad_clip": 1.0,
+  "use_bf16": true,
+  "rms_shape": [5, 31],
+  "syn_ratio_per_epoch": 0.5,
+  "syn_scale_range": [0.0, 1.25],
+  "syn_zero_prob": 0.10,
+  "w_grad_t": 0.25,
+  "w_grad_f": 0.10,
+  "w_est": 0.50,
+  "w_tv": 0.02
+}
